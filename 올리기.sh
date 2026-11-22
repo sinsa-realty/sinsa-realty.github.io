@@ -20,6 +20,9 @@ for d in factory pension building; do [ -d ../추가사진/$d/p ] && cp -rn ../�
 python -I /c/Users/smfqh/지도자료/도구/종합지도_사진상세적용.py map/assets/app.js
 python -I /c/Users/smfqh/지도자료/도구/경매기능적용.py map/assets/app.js
 JB=$(ls -t /c/Users/smfqh/깃허브/경매장부_*.csv 2>/dev/null | head -1); [ -n "$JB" ] && python -I /c/Users/smfqh/지도자료/도구/경매보강.py "$JB"
+# 모텔·숙박 지도(map/motel/) 유지, 모든 사이트 글꼴·모서리 다듬기(AI 느낌 줄이기)
+python -I /c/Users/smfqh/지도자료/도구/모텔사이트적용.py
+python -I /c/Users/smfqh/지도자료/도구/화면다듬기.py
 # 공개본에만 카카오 지도 넣기(키는 map/assets/config.js, 원본은 그대로)
 python -I /c/Users/smfqh/지도자료/도구/카카오적용.py factory/index.html pension/index.html building/index.html
 # 공개 전 점검: 휴대폰 번호가 들어가면 멈춤
