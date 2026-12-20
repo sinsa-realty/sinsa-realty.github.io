@@ -1,25 +1,42 @@
 <!doctype html>
-<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>신사공인중개사 매물지도</title>
-<style>
-:root{--bg:#f6f4ef;--card:#fff;--ink:#1d2622;--sub:#5d6862;--line:#e2ded4;--acc:#1f4a3c}
-@media (prefers-color-scheme:dark){:root{--bg:#141815;--card:#1d2320;--ink:#ecefe9;--sub:#a3ada7;--line:#2e3632;--acc:#7cc4a6}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"Malgun Gothic",sans-serif}
-main{max-width:720px;margin:0 auto;padding:40px 16px}
-h1{font-size:26px;margin:0 0 4px}p.s{color:var(--sub);margin:0 0 28px}
-a.c{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin-bottom:12px;color:inherit;text-decoration:none}
-a.c:hover{border-color:var(--acc)}a.c b{font-size:19px;color:var(--acc)}a.c span{display:block;color:var(--sub);font-size:14px}
-footer{margin-top:28px;color:var(--sub);font-size:14px}
-</style></head><body><main>
-<h1>신사공인중개사 매물지도</h1>
-<p class="s">대표 공인중개사 최훈 · 서울 강남 · 직접 확인한 매물만 올립니다</p>
-<a class="c" href="pension/"><b>전국 펜션 매매</b><span>객실·매출·주변 관광지까지 정리한 펜션 매물</span></a>
-<a class="c" href="factory/"><b>전국 공장·창고</b><span>대지·건물·전력까지 확인한 공장·창고 매물</span></a>
-<a class="c" href="building/"><b>전국 빌딩</b><span>수익형 빌딩·상가 건물 매물</span></a>
-<a class="c" href="map/house/"><b>시골집·전원주택</b><span>전국 시골집·전원주택 매물, 영상으로 보기</span></a>
-<a class="c" href="map/land/"><b>토지</b><span>전국 토지 매물과 땅 경매</span></a>
-<a class="c" href="map/building/"><b>빌딩·상가주택</b><span>꼬마빌딩·상가주택 매물</span></a>
-<a class="c" href="map/auction/"><b>경매 물건</b><span>진행 중인 전국 경매 물건</span></a>
-<a class="c" href="map/"><b>전국 종합 매물지도</b><span>모든 종류를 한 지도에서</span></a>
-<footer>문의 050-7977-9805</footer>
+<meta name="description" content="펜션·공장·빌딩·시골집·토지·경매 매물을 종류별 지도에서 찾아보세요. 신사공인중개사">
+<meta name="theme-color" content="#0F2A47">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/pretendard/1.3.9/static/pretendard-dynamic-subset.min.css">
+<style id="sian2">
+:root{color-scheme:light;--navy:#0f2a47;--acc:#17375e;--ink:#14202e;--sub:#56636f;--line:#e5e8eb}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.in{max-width:880px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left))}
+header{background:var(--navy);color:#fff;padding-top:env(safe-area-inset-top,0px)}
+header .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:26px;padding-bottom:26px}
+h1{font-size:26px;line-height:1.3;font-weight:700;margin:0}
+header p{margin:4px 0 0;color:#c9d3df;font-size:15px}
+.tel{flex:none;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.6);border-radius:4px;padding:8px 14px;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tel:hover{background:rgba(255,255,255,.12)}
+h2{font-size:17px;font-weight:700;margin:32px 0 0;padding-bottom:10px;border-bottom:1px solid var(--navy)}
+a.c{display:grid;grid-template-columns:220px 1fr auto;gap:4px 20px;align-items:baseline;padding:18px 4px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
+a.c:hover{background:#f4f6f8}
+a.c b{font-size:18px;font-weight:700;color:var(--acc)}
+a.c span{color:var(--sub);font-size:15px}
+a.c i{font-style:normal;font-size:14px;color:var(--acc)}
+a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+footer{padding:28px 0 48px;color:var(--sub);font-size:14px}
+@media(max-width:640px){header .in{flex-direction:column;align-items:flex-start;gap:14px;padding-top:22px;padding-bottom:20px}h1{font-size:23px}a.c{grid-template-columns:1fr auto}a.c span{grid-column:1;grid-row:2}a.c i{grid-column:2;grid-row:1/3;align-self:center}}
+</style></head><body>
+<header><div class="in"><div><h1>신사공인중개사 매물지도</h1>
+<p>대표 공인중개사 최훈 · 서울 강남 · 직접 확인한 매물만 올립니다</p></div>
+<a class="tel" href="tel:05079779805">문의 050-7977-9805</a></div></header>
+<main class="in">
+<h2>매물 종류</h2>
+<a class="c" href="pension/"><b>전국 펜션 매매</b><span>객실·매출·주변 관광지까지 정리한 펜션 매물</span><i>보기</i></a>
+<a class="c" href="factory/"><b>전국 공장·창고</b><span>대지·건물·전력까지 확인한 공장·창고 매물</span><i>보기</i></a>
+<a class="c" href="building/"><b>전국 빌딩</b><span>수익형 빌딩·상가 건물 매물</span><i>보기</i></a>
+<a class="c" href="map/house/"><b>시골집·전원주택</b><span>전국 시골집·전원주택 매물, 영상으로 보기</span><i>보기</i></a>
+<a class="c" href="map/land/"><b>토지</b><span>전국 토지 매물과 땅 경매</span><i>보기</i></a>
+<a class="c" href="map/building/"><b>빌딩·상가주택</b><span>꼬마빌딩·상가주택 매물</span><i>보기</i></a>
+<a class="c" href="map/auction/"><b>경매 물건</b><span>진행 중인 전국 경매 물건</span><i>보기</i></a>
+<a class="c" href="map/"><b>전국 종합 매물지도</b><span>모든 종류를 한 지도에서</span><i>보기</i></a>
+<footer>신사공인중개사 · 문의 050-7977-9805</footer>
 </main></body></html>
