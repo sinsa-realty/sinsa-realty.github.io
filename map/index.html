@@ -46,7 +46,7 @@
       <div class="cbody"><div class="cprice num">${m.low!=null?"최저 "+won(m.low):m.sale!=null?won(m.sale):"월 "+m.rent+"만"}</div><div class="cmeta">${esc(m.sido+" "+m.sigun+" "+m.dong)}</div><div class="ckind">${esc(C.sites[m.k].name)} · ${esc(m.kind)}</div></div></a>`).join("");
     // 추천 카드는 해당 사이트의 그 매물로 바로 이동
     Promise.all([...new Set(picks.map(p=>p.k))].map(k=>fetch(`data/${k}.json`).then(r=>r.json()).then(L=>[k,L]))).then(all=>{
-      const idx={}; all.forEach(([k,L])=>L.forEach((m,i)=>idx[k+"|"+m.id]=i));
+      const idx={}; all.forEach(([k,L])=>L.filter(m=>!m.hide).forEach((m,i)=>idx[k+"|"+m.id]=i));
       document.querySelectorAll("#picks .card").forEach((a,j)=>{const p=picks[j]; const i=idx[p.k+"|"+p.id]; if(i!=null) a.href=`${p.k}/#${i}`;});
     });
   });

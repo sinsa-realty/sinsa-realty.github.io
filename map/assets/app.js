@@ -483,7 +483,7 @@
   /* ── 시작 ── */
   function start() {
     fetch(`../data/${SITE}.json`).then((r) => r.json()).then((data) => {
-      items = data; items.forEach((m, i) => m.idx = i);
+      items = data.filter((m) => !m.hide); items.forEach((m, i) => m.idx = i);
       try { MAP = CFG.kakaoKey && window.kakao && kakao.maps ? kakaoMap() : leafletMap(); } catch (e) { console.error(e); MAP = null; }
       refresh(true); route();
     });
